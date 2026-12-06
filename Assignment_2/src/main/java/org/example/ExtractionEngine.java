@@ -14,7 +14,7 @@ import java.net.URLEncoder;
  */
 public class ExtractionEngine {
 
-    private static final String API_KEY = "***REMOVED***";
+    private static final String API_KEY = System.getenv("NEWS_API_KEY");
     private static final String BASE_URL = "https://newsapi.org/v2/everything?";
 
     /**
